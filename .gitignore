@@ -1,5 +1,6 @@
 data
 *.txt
+!requirements_cgr.txt
 *.out
 
 # Byte-compiled / optimized / DLL files

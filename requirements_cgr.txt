@@ -1,0 +1,11 @@
+datasets
+transformers
+accelerate
+bitsandbytes
+torch
+tqdm
+pandas
+numpy
+scikit-learn
+joblib
+regex
